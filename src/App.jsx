@@ -13,7 +13,9 @@ function App() {
             <p className="text-slate-600">
           배화여자대학교
       </p>
-
+            <p className="text-slate-600">
+          이진선 왔다감.
+      </p>
       
       <button
         type="button"
